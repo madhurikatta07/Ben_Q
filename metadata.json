@@ -1,0 +1,6 @@
+{
+  "name": "BenQ Store",
+  "description": "A premium e-commerce shopping experience for electronics, fashion, accessories, and lifestyle essentials with high-conversion UI, real-time search, interactive AI chat assistant, and admin analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
